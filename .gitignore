@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+
+# 数据文件，与代码无关
+*.xls
+*.xlsx
+# Excel 打开时的临时锁文件
+~$*
